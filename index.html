@@ -11,10 +11,10 @@
 
   <style>
     /* =================================================================
-       DESIGN TOKENS — Editorial Neubrutalism (Cream, Ink & Crimson)
+       DESIGN TOKENS — Editorial Neubrutalism (Red, White & Mustard)
        ================================================================= */
     :root {
-      --bg: #FDF9F0;
+      --bg: #FFFFFF;
       --card: #FFFFFF;
       --ink: #1A1A1A;
       --ink-soft: #4B5563;
@@ -22,7 +22,8 @@
       --crimson-dark: #991B1B;
       --crimson-light: #FEE2E2;
       --gold: #D97706;
-      --gold-light: #FEF3C7;
+      --mustard: #EAB308;
+      --gold-light: #FEF08A;
       --green: #15803D;
       --green-light: #DCFCE7;
       --blue: #1D4ED8;
@@ -35,6 +36,10 @@
       --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, monospace;
       --radius: 12px;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     *, *::before, *::after {
@@ -81,8 +86,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(253, 249, 240, 0.96);
-      backdrop-filter: blur(8px);
+      background: var(--crimson);
       border-bottom: 3px solid var(--ink);
     }
 
@@ -109,8 +113,8 @@
       width: 42px;
       height: 42px;
       border-radius: 10px;
-      background: var(--crimson);
-      color: #FFFFFF;
+      background: var(--mustard);
+      color: var(--ink);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -124,14 +128,14 @@
       font-weight: 900;
       font-size: 19px;
       line-height: 1.05;
-      color: var(--ink);
+      color: #FFFFFF;
     }
 
     .brand-sub {
       font-family: var(--font-mono);
       font-size: 10px;
       font-weight: 800;
-      color: var(--crimson);
+      color: var(--gold-light);
       text-transform: uppercase;
       letter-spacing: 0.08em;
       margin-top: 2px;
@@ -281,10 +285,42 @@
     }
 
     .page-view {
-      display: none;
-      padding-top: 0;
+      display: block;
+      padding-top: 24px;
+      padding-bottom: 56px;
+      margin-bottom: 24px;
+      scroll-margin-top: 96px;
+    }
+
+    .page-view:last-of-type {
+      margin-bottom: 0;
       padding-bottom: 0;
-      margin-top: 0;
+    }
+
+    .infographic-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .infographic-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .infographic-slot {
+      background: #FFFBEB;
+      border: 2.5px dashed var(--crimson);
+      border-radius: 14px;
+      padding: 36px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 280px;
     }
 
     .page-view.active {
@@ -959,9 +995,10 @@
 
       <nav id="nav-bar" class="nav-bar" aria-label="Main Navigation">
         <button type="button" class="nav-btn active" data-page="home" onclick="showPage('home')">Article &amp; Video</button>
-        <button type="button" class="nav-btn" data-page="game" onclick="showPage('game')">30-Day Owner Sim</button>
+        <button type="button" class="nav-btn" data-page="infographics" onclick="showPage('infographics')">Infographics</button>
+        <button type="button" class="nav-btn" data-page="game" onclick="showPage('game')">30-Day Management Sim</button>
         <button type="button" class="nav-btn" data-page="calculator" onclick="showPage('calculator')">Unit Economics</button>
-        <button type="button" class="nav-btn" data-page="market" onclick="showPage('market')">Market Map</button>
+        <button type="button" class="nav-btn" data-page="market" onclick="showPage('market')">Management Comparison</button>
       </nav>
     </div>
   </header>
@@ -969,34 +1006,14 @@
   <main class="container">
 
     <!-- =================================================================
-         PAGE 1: FEATURE ARTICLE & NEWS PACKAGE
+         SECTION 1: FEATURE ARTICLE, NEWS PACKAGE & INFOGRAPHICS
          ================================================================= -->
     <section id="page-home" class="page-view active">
-      <div class="page-kicker">Business &amp; Economic Reporting • Special Interactive Feature</div>
-      <h1 class="page-title">The Gepuk Wars: Inside Ayam Gepuk Tok Mat &amp; Malaysia’s Fiery Market Boom</h1>
+      <div class="page-kicker">Business &amp; Management Reporting • Special Interactive Feature</div>
+      <h1 class="page-title">Managing the Heat: Inside Ayam Gepuk Tok Mat &amp; Malaysia’s F&amp;B Operations</h1>
       <p class="page-lead">
-        Walk down almost any busy commercial strip in Malaysia—from Klang Valley student hubs to Penang and Johor Bahru—and you will pass multiple ayam gepuk shops within a few blocks. How did a pounded fried chicken dish become one of the nation’s fiercest quick-service battlefields—and how do fast-scaling brands like <strong>Ayam Gepuk Tok Mat</strong> protect their margins behind the queues?
+        Scaling an ayam gepuk brand across Malaysia takes far more than a viral sambal recipe. From kitchen SOPs and part-timer retention to supply chain discipline and dual pricing, how do fast-growing operators like <strong>Ayam Gepuk Tok Mat</strong> manage daily operations behind the lunch queues?
       </p>
-
-      <!-- KPI STRIP -->
-      <div class="kpi-grid">
-        <div class="kpi-box dark">
-          <div class="kpi-val" style="color:#FBBF24;">45 Branches</div>
-          <div class="kpi-lbl">Tok Mat growth across 5 states since 2024</div>
-        </div>
-        <div class="kpi-box">
-          <div class="kpi-val" style="color:var(--crimson);">4.5★</div>
-          <div class="kpi-lbl">Across 17,700+ customer reviews</div>
-        </div>
-        <div class="kpi-box">
-          <div class="kpi-val">RM12.90–15.90</div>
-          <div class="kpi-lbl">Typical Malaysian walk-in set range</div>
-        </div>
-        <div class="kpi-box">
-          <div class="kpi-val" style="color:var(--green);">7+ Rivals</div>
-          <div class="kpi-lbl">Competing across major hubs</div>
-        </div>
-      </div>
 
       <!-- FEATURE ARTICLE (FULL WIDTH) -->
       <div class="article-layout">
@@ -1040,7 +1057,7 @@
           <div>
             <span class="kicker" style="margin-bottom:8px;">Broadcast • News Package</span>
             <h2 class="font-serif" style="font-size:clamp(24px,3.2vw,32px);font-weight:900;margin:0;line-height:1.15;">
-              Watch: Inside Malaysia’s Ayam Gepuk Boom
+              Watch: Inside Ayam Gepuk Management
             </h2>
           </div>
           <div style="font-family:var(--font-mono);font-size:11px;font-weight:700;color:var(--ink-soft);">
@@ -1056,12 +1073,12 @@
               <div style="font-size:13px;color:#D1D5DB;margin-top:4px;">Embed your YouTube or broadcast package iframe here</div>
             </div>
             <p style="font-size:14.5px;color:var(--ink-soft);margin:0;">
-              A field report featuring lunch-rush footage, diner vox pops, and a breakdown of how delivery markups and chili inflation reshape every RM15 plate across Malaysia.
+              A field report featuring lunch-rush footage, operational insights, and a breakdown of how delivery markups, staff workflow, and chili inflation are managed across Malaysia.
             </p>
           </div>
 
           <div class="sub-card" style="background:var(--gold-light);box-shadow:var(--shadow-sm);">
-            <div class="font-mono" style="font-size:10px;font-weight:800;text-transform:uppercase;color:#92400E;margin-bottom:8px;">Key Takeaway Box</div>
+            <div class="font-mono" style="font-size:10px;font-weight:800;text-transform:uppercase;color:#92400E;margin-bottom:8px;">Key Management Takeaways</div>
             <ul style="margin:0;padding-left:18px;font-size:13.5px;color:var(--ink);display:flex;flex-direction:column;gap:10px;">
               <li><strong>Dual Pricing:</strong> Delivery menus sit ~25–30% above walk-in prices to protect margins.</li>
               <li><strong>Add-On Engines:</strong> Drinks, <em>kobis goreng</em>, and <em>tempe</em> quietly subsidize the chicken.</li>
@@ -1071,42 +1088,37 @@
         </div>
       </section>
 
-      <!-- TEASER CARDS TO INTERACTIVE PAGES -->
-      <div class="teaser-grid">
-        <button type="button" class="teaser-card" onclick="showPage('game')">
-          <div>
-            <div class="page-kicker">Interactive • Page 02</div>
-            <div class="font-serif" style="font-size:21px;font-weight:900;margin-bottom:6px;">30 Days in Malaysia</div>
-            <p style="font-size:13.5px;color:var(--ink-soft);margin:0;">Step into the owner’s shoes across 12 real operational shocks—from chili hikes to seasonal dips.</p>
-          </div>
-          <span class="font-mono" style="font-size:12px;font-weight:800;color:var(--crimson);">Play Owner Sim →</span>
-        </button>
+      <!-- INFOGRAPHIC SLOTS (DIRECTLY BELOW VIDEO) -->
+      <section id="page-infographics" class="editorial-card" style="margin-top:28px;scroll-margin-top:96px;">
+        <span class="kicker" style="background:var(--gold-light);color:var(--ink);border-color:var(--ink);">Visual Journalism • Infographics</span>
+        <h2 class="font-serif" style="font-size:clamp(24px,3.2vw,32px);font-weight:900;margin:0 0 8px;line-height:1.15;">
+          Operations &amp; Management Breakdown
+        </h2>
+        <p style="font-size:14.5px;color:var(--ink-soft);margin:0;">
+          Embed or upload your visual infographics below to illustrate how Ayam Gepuk Tok Mat manages supply chains, staffing, and outlet profitability.
+        </p>
 
-        <button type="button" class="teaser-card" onclick="showPage('calculator')">
-          <div>
-            <div class="page-kicker">Interactive • Page 03</div>
-            <div class="font-serif" style="font-size:21px;font-weight:900;margin-bottom:6px;">Unit Economics Calculator</div>
-            <p style="font-size:13.5px;color:var(--ink-soft);margin:0;">Build your own ayam gepuk plate and toggle Dine-In vs. Delivery to see where every ringgit goes.</p>
+        <div class="infographic-grid">
+          <div class="infographic-slot">
+            <div class="font-mono" style="font-size:12px;font-weight:800;color:var(--crimson);text-transform:uppercase;margin-bottom:6px;">Infographic Slot 01</div>
+            <div class="font-serif" style="font-size:20px;font-weight:900;margin-bottom:6px;">Joint-Venture (Usahasama) Management Flow</div>
+            <p style="font-size:13px;color:var(--ink-soft);max-width:300px;margin:0;">Replace this placeholder with your infographic image or SVG chart showing HQ vs. branch partner roles.</p>
           </div>
-          <span class="font-mono" style="font-size:12px;font-weight:800;color:var(--crimson);">Break the Margin →</span>
-        </button>
 
-        <button type="button" class="teaser-card" onclick="showPage('market')">
-          <div>
-            <div class="page-kicker">Interactive • Page 04</div>
-            <div class="font-serif" style="font-size:21px;font-weight:900;margin-bottom:6px;">Malaysia Market Map</div>
-            <p style="font-size:13.5px;color:var(--ink-soft);margin:0;">Compare Ayam Gepuk Tok Mat side-by-side against Pak Raden, Top Global, Super Ngetopp, and more.</p>
+          <div class="infographic-slot">
+            <div class="font-mono" style="font-size:12px;font-weight:800;color:var(--crimson);text-transform:uppercase;margin-bottom:6px;">Infographic Slot 02</div>
+            <div class="font-serif" style="font-size:20px;font-weight:900;margin-bottom:6px;">Kitchen Cost &amp; Waste Control</div>
+            <p style="font-size:13px;color:var(--ink-soft);max-width:300px;margin:0;">Replace this placeholder with your infographic image illustrating raw material management, COGS, and staffing.</p>
           </div>
-          <span class="font-mono" style="font-size:12px;font-weight:800;color:var(--crimson);">Explore Competitors →</span>
-        </button>
-      </div>
+        </div>
+      </section>
     </section>
 
     <!-- =================================================================
-         PAGE 2: 30 DAYS IN MALAYSIA (REAL OWNER SIMULATION)
+         SECTION 2: 30 DAYS IN MALAYSIA (REAL OWNER SIMULATION)
          ================================================================= -->
     <section id="page-game" class="page-view">
-      <div class="page-kicker">Page 02 • Realistic Business Simulation</div>
+      <div class="page-kicker">Interactive 01 • Management Simulation</div>
 
       <div id="dashboard-bar" class="dashboard-bar" aria-label="Live business metrics">
         <div class="metric-card dark">
@@ -1292,13 +1304,13 @@
     </section>
 
     <!-- =================================================================
-         PAGE 4: MALAYSIA MARKET MAP & COMPETITORS
+         SECTION 4: MANAGEMENT COMPARISON SNAPSHOT
          ================================================================= -->
     <section id="page-market" class="page-view">
-      <div class="page-kicker">Page 04 • Market Saturation</div>
-      <h1 class="page-title">Malaysia Competitor Snapshot</h1>
+      <div class="page-kicker">Interactive 03 • Management Snapshot</div>
+      <h1 class="page-title">Malaysia Operational Models Comparison</h1>
       <p class="page-lead">
-        Filter the ayam gepuk players competing across Malaysian commercial hubs to compare their price positioning, spice identity, and primary customer hook.
+        Filter the ayam gepuk players operating across Malaysian commercial hubs to compare their management approach, pricing discipline, and core operational focus.
       </p>
 
       <div class="filter-row">
@@ -1354,12 +1366,10 @@
     }
 
     function showPage(pageId) {
-      var pages = document.querySelectorAll('.page-view');
-      for (var i = 0; i < pages.length; i++) {
-        pages[i].classList.remove('active');
-      }
       var target = document.getElementById('page-' + pageId);
-      if (target) { target.classList.add('active'); }
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
 
       var navBtns = document.querySelectorAll('.nav-btn[data-page]');
       for (var j = 0; j < navBtns.length; j++) {
@@ -1375,8 +1385,6 @@
           hBtn.textContent = '☰';
         }
       }
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     window.addEventListener('scroll', function () {
