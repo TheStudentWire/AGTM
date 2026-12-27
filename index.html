@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ayam Gepuk Tok Mat &amp; Malaysia’s F&amp;B Economics</title>
+  <title>Beyond the Hype: How Ayam Gepuk Tok Mat Manages Its Rapid Growth</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -312,23 +312,8 @@
        ARTICLE, VIDEO & INFOGRAPHICS
        ================================================================= */
     .article-layout { display: grid; grid-template-columns: 1fr; gap: 28px; margin-bottom: 36px; }
-    .news-package-section { margin-bottom: 36px; }
-    .news-package-grid { display: grid; grid-template-columns: 8fr 4fr; gap: 24px; align-items: start; }
-
     .article-body p { font-size: 15.5px; color: #27272A; margin: 0 0 18px; }
     .article-body h2 { font-family: var(--font-serif); font-size: 24px; font-weight: 900; margin: 28px 0 10px; line-height: 1.2; }
-
-    .pull-quote {
-      border-left: 6px solid var(--crimson);
-      background: #FFFBEB;
-      padding: 16px 20px;
-      margin: 24px 0;
-      font-family: var(--font-serif);
-      font-size: 19px;
-      font-weight: 800;
-      line-height: 1.3;
-      border-radius: 0 10px 10px 0;
-    }
 
     .video-placeholder {
       position: relative;
@@ -345,42 +330,42 @@
       text-align: center;
       padding: 20px;
       overflow: hidden;
-      margin-bottom: 14px;
+      margin-bottom: 8px;
     }
 
     .play-circle {
-      width: 58px;
-      height: 58px;
+      width: 52px;
+      height: 52px;
       border-radius: 50%;
       background: var(--crimson);
       border: 3px solid #FFFFFF;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 22px;
-      margin-bottom: 10px;
+      font-size: 20px;
+      margin-bottom: 8px;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
     }
 
-    .infographic-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      margin-top: 20px;
+    .article-figure {
+      margin: 24px 0;
     }
 
-    .infographic-slot {
-      background: #FFFBEB;
-      border: 2.5px solid var(--ink);
-      border-radius: 14px;
-      padding: 36px 24px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 280px;
+    .article-figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: var(--border);
+      border-radius: 12px;
       box-shadow: var(--shadow-sm);
+    }
+
+    .article-figure figcaption {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+      margin-top: 8px;
+      text-align: center;
     }
 
     /* =================================================================
@@ -565,8 +550,6 @@
 
     /* Responsive */
     @media (max-width: 900px) {
-      .news-package-grid { grid-template-columns: 1fr; }
-      .infographic-grid { grid-template-columns: 1fr; }
       .calc-grid { grid-template-columns: 1fr; }
       .premise-grid { grid-template-columns: repeat(2, 1fr); }
       .dashboard-bar { grid-template-columns: repeat(2, 1fr); }
@@ -601,8 +584,7 @@
       </button>
 
       <nav id="nav-bar" class="nav-bar" aria-label="Main Navigation">
-        <button type="button" class="nav-btn active" data-page="home" onclick="showPage('home')">Article &amp; Video</button>
-        <button type="button" class="nav-btn" data-page="infographics" onclick="showPage('infographics')">Infographics</button>
+        <button type="button" class="nav-btn active" data-page="home" onclick="showPage('home')">Full Story</button>
         <button type="button" class="nav-btn" data-page="game" onclick="showPage('game')">30-Day Management Sim</button>
         <button type="button" class="nav-btn" data-page="calculator" onclick="showPage('calculator')">Unit Economics</button>
       </nav>
@@ -612,110 +594,268 @@
   <main class="container">
 
     <!-- =================================================================
-         SECTION 1: ARTICLE, VIDEO & INFOGRAPHICS
+         SECTION 1: UNIFIED FEATURE ARTICLE (Full Story + Infographics + Video)
          ================================================================= -->
     <section id="page-home" class="page-view active">
       <div class="page-kicker">Business &amp; Management Reporting</div>
       <h1 class="page-title">Beyond the Hype: How Ayam Gepuk Tok Mat Manages Its Rapid Growth</h1>
       <p class="page-lead">
-        Scaling an ayam gepuk brand across Malaysia takes far more than a viral sambal recipe. From kitchen SOPs and part-timer retention to supply chain discipline and dual pricing, how do fast-growing operators like <strong>Ayam Gepuk Tok Mat</strong> manage daily operations behind the lunch queues?
+        As the ayam gepuk business becomes increasingly competitive in Malaysia, Ayam Gepuk Tok Mat is strengthening its management and operational efficiency to support expansion while maintaining consistent food quality across its outlets.
       </p>
 
       <div class="article-layout">
         <article class="editorial-card article-body">
           <div style="font-family:var(--font-mono);font-size:11.5px;font-weight:700;color:var(--ink-soft);margin-bottom:20px;border-bottom:1.5px solid #E5E7EB;padding-bottom:12px;">
-            By Liyana Aris, Auni Azmizan, Firdaus Rahman &amp; Syahira Afzanizam • SHAH ALAM • 27 December 2026
+            By Liyana Aris, Auni Azmizan, Firdaus Rahman &amp; Syahira Afzanizam • SHAH ALAM • 28 December 2026
           </div>
 
           <p>
-            At 12:30 PM on a weekday in any major Malaysian commercial row, the smell of garlic, toasted cashews, and freshly pounded <em>cili padi</em> drifts out to the sidewalk. University students, office workers, and delivery riders queue shoulder-to-shoulder. What used to be a niche Indonesian street-food import has turned into one of Malaysia’s most aggressively contested quick-service dining segments.
+            Established in April 2024, the homegrown food and beverage (F&amp;B) business has grown from a home-based operation into a company with almost 45 outlets across Negeri Sembilan, Selangor, Melaka, Kuala Lumpur and Johor.
           </p>
 
           <p>
-            Leading the charge is <strong>Ayam Gepuk Tok Mat</strong>. Launched with a punchy identity built around its signature tagline—<em>#XpodehXghaso</em>—the brand scaled rapidly through a joint-venture (<em>usahasama</em>) model, keeping branding, recipes, and central supply discipline unified while pooling capital across partners.
-          </p>
-
-          <div class="pull-quote">
-            “In a saturated Malaysian market, viral queues are easy to rent for a week—what separates survivors from casualties is unit economics.”
-          </div>
-
-          <h2>Why Chains Cluster in Malaysia’s Busy Hubs</h2>
-          <p>
-            Economists call it <strong>agglomeration</strong>: competing businesses cluster in the same commercial rows because shared demand lowers everyone’s customer-acquisition cost. University towns, industrial parks, and dense suburban centers create predictable lunch and dinner peaks—making them the ideal proving ground for fast-turnaround ayam gepuk menus.
+            However, expanding into more locations also requires the company to coordinate employees, manage supplies and maintain food preparation standards across its growing network.
           </p>
 
           <p>
-            Yet the same density triggers fierce margin compression. Walk-in diners anchor on affordable entry prices around RM10.90 to RM12.90, while delivery apps take roughly 25% to 30% in commission. Behind the counter, raw chicken and chili prices swing sharply, part-timer turnover is constant, and off-peak seasons cut daytime foot traffic overnight.
+            Nor Fazura, the company’s Human Resource (HR) Manager, said the business began when its founder, who previously worked as a banker, developed an interest in cooking and research and development (R&amp;D).
           </p>
 
-          <h2>Replace or Edit With Your Final Reporting Copy</h2>
           <p>
-            <em>[Reporter Note: Insert your direct interview quotes from Ayam Gepuk Tok Mat management, local shop owners, and Malaysian diners here to finalize the written feature.]</em>
+            “At first, we started from home, and our founder actually enjoyed cooking and research and development (R&amp;D),” she explained.
+          </p>
+
+          <p>
+            The founder initially prepared 10 chickens from home before increasing production to 50 as demand grew, leading to the opening of the first physical outlet in Seremban Betaria, Negeri Sembilan.
+          </p>
+
+          <p>
+            “The company’s expansion now has accelerated over the years, with three outlets opened in 2024, followed by 11 in 2025 and 31 in 2026. Now we have almost 45 outlets,” Fazura stated.
+          </p>
+
+          <p>
+            Another 10 outlets are currently undergoing renovation and are expected to begin operations in 2027, bringing the company closer to its target of 100 outlets by the end of the year.
+          </p>
+
+          <h2>Managing Food Quality Through Standard Operating Procedures</h2>
+          <p>
+            Maintaining consistent food quality across different locations remains one of the company’s main management priorities.
+          </p>
+          <p>
+            Fazura said the company relies on standard operating procedures (SOPs) to ensure that customers receive the same taste and quality regardless of the outlet they visit.
+          </p>
+          <p>
+            “What we bring through Ayam Gepuk Tok Mat is a food SOP that ensures the taste remains suitable for the Malaysian palate, even though ayam gepuk originally comes from Indonesia,” she said.
+          </p>
+          <p>
+            The founder developed the food SOPs to guide outlets in preparing meals according to the company’s standards. Selected ingredients and supplies must also be purchased through the headquarters (HQ), while outlet operators are required to follow the established procedures.
+          </p>
+          <p>
+            Fazura said maintaining the same taste across outlets is important as the company enters new markets and serves customers from different locations.
+          </p>
+          <p>
+            “I think the key factor is that we maintain the quality and food SOPs so that the taste remains consistent,” she said.
+          </p>
+
+          <h2>Managing Production Capacity While Preserving Freshness</h2>
+          <p>
+            Increasing production while maintaining food quality has become another challenge as the company receives more orders.
+          </p>
+          <p>
+            Fazura stated higher demand requires the business to increase its production capacity without changing the taste or preparation standards. She explained that recruiting more employees also creates additional financial commitments, while differences in employees’ performance and working conditions can affect production.
+          </p>
+          <p>
+            The company prioritises freshly prepared food and does not operate a central kitchen, meaning each outlet prepares its own marinated chicken and sambal.
+          </p>
+          <p>
+            “Our founder wants all our food to be fresh, so we do not have a central kitchen,” she added.
+          </p>
+          <p>
+            Outlets also avoid preparing excessive amounts of sambal at once to maintain its freshness and quality. Besides that, the company has adjusted its preparation methods to improve production efficiency, particularly in preparing sambal.
+          </p>
+          <p>
+            Previously, employees relied entirely on manual labour to grind fresh chillies, but differences in physical strength sometimes resulted in inconsistent sambal textures. To address this, the company introduced a semi-automatic method that combines food processors with manual preparation.
+          </p>
+
+          <!-- INLINE AUDIO CLIP 1: SEMI-AUTO SAMBAL PREP -->
+          <figure class="article-figure">
+            <audio controls preload="metadata" style="width:100%;">
+              <source src="FAZURA AUDIO 1.mp3" type="audio/mp3" />
+              Your browser does not support embedded audio playback.
+            </audio>
+            <figcaption>Nor Fazura on transitioning from 100% manual grinding to a semi-automatic sambal prep process.</figcaption>
+          </figure>
+
+          <p>
+            It also introduced night shifts to prepare selected ingredients, where night-shift employees prepare items such as sliced cucumbers and cabbage, while fresh chicken marinades are prepared during the day.
+          </p>
+          <p>
+            Fazura said these adjustments help the outlets manage larger production demands while maintaining food quality.
+          </p>
+
+          <!-- INLINE VIDEO -->
+          <figure class="article-figure">
+            <div class="video-placeholder">
+              <div class="play-circle">▶</div>
+              <div class="font-mono" style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:#FDE68A;">Embed Video Iframe Here</div>
+            </div>
+            <figcaption>Inside Ayam Gepuk Tok Mat’s daily operations and SOPs.</figcaption>
+          </figure>
+
+          <h2>Strengthening Departmental Management and Coordination at Headquarters</h2>
+          <p>
+            As the number of outlets increases, the company depends on its HQ to coordinate different areas of the business and ensure that operations follow established standards.
+          </p>
+          <p>
+            The HQ has five main departments: HR, Administration and Finance, Marketing, Operations and Business Development (BD), alongside the personal assistants to the company’s bosses.
+          </p>
+          <p>
+            HR manages employee-related matters, while Administration and Finance handles administrative and financial responsibilities, including supplier coordination.
+          </p>
+          <p>
+            According to Fazura, supply arrangements are organised according to outlet locations to reduce delivery delays and protect ingredient quality. For example, outlets in Johor receive chicken supplies from Melaka or Negeri Sembilan instead of Kuala Lumpur to reduce the risk of damaged supplies and late deliveries.
+          </p>
+          <p>
+            Meanwhile, the Marketing Department manages grand openings, promotions, brand awareness campaigns and relationships with key opinion leaders (KOLs). It also organises activities such as the <em>Gepuk dan Menang</em> campaign to encourage customer participation.
+          </p>
+          <p>
+            Fazura said each outlet contributes a marketing fee to HQ for five years, allowing the central team to coordinate marketing activities. The Operations Department oversees daily outlet activities and ensures employees follow food preparation and service procedures.
+          </p>
+          <p>
+            The BD Department conducts market research to assess locations proposed by investors who are interested in opening new outlets. Fazura said the team evaluates whether a proposed location has the potential to attract the company’s target customers and may recommend an alternative if necessary.
+          </p>
+          <p>
+            “The Business Development Department will first conduct market research to determine whether the location that the investor wants to open has potential or not,” she said.
+          </p>
+          <p>
+            The company also aims to help investors recover their initial capital within six to 12 months.
+          </p>
+
+          <h2>Improving Outlet Management to Support Sales Performance</h2>
+
+          <!-- INLINE INFOGRAPHIC: OUTLET GROWTH -->
+          <figure class="article-figure">
+            <img src="INFOGRAPHIC 1.jpeg" alt="Ayam Gepuk Tok Mat outlet growth from 2024 to 2027" />
+            <figcaption>Outlet growth from 3 shops in 2024 to 45 open in 2026, with 10 more in renovations for 2027.</figcaption>
+          </figure>
+
+          <p>
+            Although HQ manages the company’s overall direction, individual outlet performance also depends on how owners supervise their daily operations.
+          </p>
+          <p>
+            Fazura said outlets tend to perform well when their owners are directly involved in monitoring the business instead of depending entirely on employees.
+          </p>
+          <p>
+            She highlighted the Bangi outlet as an example, which previously recorded monthly sales of more than RM600,000. Its owner, who formerly worked as a lecturer, decided to focus on managing the outlet and monitoring its daily performance.
+          </p>
+          <p>
+            “What makes the difference is that the bosses themselves take care of the outlet,” she said.
+          </p>
+
+          <!-- INLINE AUDIO CLIP 2: HANDS-ON OUTLET MANAGEMENT -->
+          <figure class="article-figure">
+            <audio controls preload="metadata" style="width:100%;">
+              <source src="FAZURA AUDIO 2.mp3" type="audio/mp3" />
+            </audio>
+            <figcaption>Nor Fazura on why hands-on outlet owners keep costs, staffing, and SOPs under control.</figcaption>
+          </figure>
+
+          <p>
+            The owner monitors costs, staffing and daily operations while ensuring employees follow SOPs and maintain food quality. Although the outlet temporarily closed following a fire, it continued to receive attention on social media.
+          </p>
+          <p>
+            Other branches have also recorded encouraging sales figures, including the Adda Heights outlet in Johor. Fazura said the company initially set a monthly sales target of RM220,000 for the outlet, but it recorded RM287,000 during its first month. The Bandar Sri Putra outlet also recorded monthly sales of approximately RM300,000.
+          </p>
+          <p>
+            According to Fazura, locations with large student populations can attract strong demand because younger customers find the food’s prices and portions affordable. However, she stressed that having a strategic location alone is not enough to guarantee strong sales without consistent food quality and proper outlet management.
+          </p>
+
+          <h2>Managing Customer Feedback to Maintain Trust and Service Quality</h2>
+          <p>
+            Customer feedback is another part of the company’s management approach, with the team monitoring responses through several communication channels.
+          </p>
+          <p>
+            Customers can share their experiences through Threads, TikTok and Instagram, contact HQ by email or telephone, or scan QR codes placed on outlet tables to submit complaints.
+          </p>
+          <p>
+            Fazura said the company has also started using an artificial intelligence (AI) chatbot to assist with the initial complaint process. The system asks customers to identify the outlet they visited before forwarding their complaints to the relevant person in charge or regional manager.
+          </p>
+          <p>
+            For instance, complaints involving outlets in Negeri Sembilan are directed to the manager responsible for that region, allowing the team to identify the outlet and address specific issues such as missing food items.
+          </p>
+          <p>
+            If a complaint cannot be resolved through other means, the company may offer a refund.
+          </p>
+          <p>
+            “If the problem still cannot be resolved, we will try to provide a refund because the customer has already paid and deserves to receive something that matches the price,” she said.
+          </p>
+          <p>
+            Fazura also said an unpaid review by food influencer Jason generated significant attention for the business. She explained that organic reviews can build customer confidence because audiences recognise the influencer for sharing honest food reviews.
+          </p>
+          <p>
+            “Organic reviews make people trust us more,” she said.
+          </p>
+          <p>
+            However, she stressed that publicity must be supported by consistent food quality, as customers who visit after watching a review will expect the same experience. The review also increased the company’s recognition among potential business partners interested in opening outlets.
+          </p>
+
+          <h2>Strengthening Operational Management Through Supply Chain and Workforce Coordination</h2>
+          <p>
+            Alongside the responsibilities handled by HQ departments, the company has improved its supply chain and outlet operations to support its growing business.
+          </p>
+          <p>
+            Haji Mohd Abu Bakar, the company’s Business Development Manager for Operations and Projects, said the business previously depended on external suppliers to provide ingredients. It initially purchased supplies from a local mart, with outlet managers responsible for placing orders and monitoring stock manually.
+          </p>
+          <p>
+            “Before this, we did not have our own warehouse,” he said.
+          </p>
+          <p>
+            In 2026, the company established its own warehouse and introduced a delivery lorry to improve stock management and distribution. Abu Bakar said the arrangement has reduced the need for outlet managers to find suppliers or organise their own purchases, allowing them to focus more on daily operations.
+          </p>
+          <p>
+            However, managing customer demand remains challenging, particularly at outlets with high sales during peak hours. Abu Bakar said the company operates a table-service system, with employees expected to serve food within 10 minutes.
+          </p>
+          <p>
+            The lunch period between noon and 3pm is particularly demanding because outlets receive a high volume of orders within a limited time. Outlets also handle orders through delivery platforms such as GrabFood, Foodpanda and Shopee, requiring employees to manage both dine-in and delivery customers.
+          </p>
+          <p>
+            The Operations team ensures employees understand their responsibilities to prevent service delays. When customers complain about slow service or delayed orders, the team contacts them directly to apologise and address the issue.
+          </p>
+          <p>
+            Employee training is another part of the company’s operational planning. Abu Bakar said new employees undergo 14 days of training at an existing outlet before they begin working at a new branch.
+          </p>
+          <p>
+            “Before they enter an outlet, whether it is a new outlet or new staff, we will train them first,” he said.
+          </p>
+          <p>
+            The training covers food preparation, kitchen procedures, bar preparation and customer service. He added that the founder personally developed the food preparation SOPs to guide employees in carrying out their duties consistently.
+          </p>
+          <p>
+            Norsyahira Binti Ishak, supervisor of the Bandar Sri Putra outlet, explained that managing customer demand during peak hours requires early preparation and proper staff allocation. Kitchen staff are instructed to stay prepared and fry additional chicken in advance to ensure food is readily available and prevent delays, while staff allocation is adjusted higher than usual to ensure smoother outlet operations.
+          </p>
+
+          <h2>Managing Future Expansion and Long-Term Business Direction</h2>
+
+          <!-- INLINE INFOGRAPHIC: SALES TARGET & BRANCH COMPARISON -->
+          <figure class="article-figure">
+            <img src="INFOGRAPHIC 2.png" alt="Ayam Gepuk Tok Mat 2026 sales target and monthly branch comparison" />
+            <figcaption>Comparing the RM100 million yearly target across 45 open outlets against monthly branch sales.</figcaption>
+          </figure>
+
+          <p>
+            With its management structure and operations continuing to develop, Ayam Gepuk Tok Mat is preparing for another phase of expansion in 2027. The company has set a target of reaching 100 outlets by the end of 2027, with plans to strengthen its presence in Johor before expanding into Perak and other northern states.
+          </p>
+          <p>
+            Beyond outlet expansion, the company has also exceeded its financial target of RM100 million in 2026, based on its internal calculations and royalty collections from joint-venture outlets.
+          </p>
+          <p>
+            As Ayam Gepuk Tok Mat works towards its 100-outlet target, its ability to coordinate employees, manage supplies and maintain consistent operational standards will remain important to its long-term performance in the market.
+          </p>
+          <p>
+            Its expansion reflects not only the demand for ayam gepuk, but also the importance of structured management in ensuring business growth does not come at the expense of food quality and customer satisfaction.
           </p>
         </article>
       </div>
-
-      <!-- NEWS PACKAGE SECTION -->
-      <section class="editorial-card news-package-section">
-        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:20px;">
-          <div>
-            <span class="kicker" style="margin-bottom:8px;">Broadcast • News Package</span>
-            <h2 class="font-serif" style="font-size:clamp(24px,3.2vw,32px);font-weight:900;margin:0;line-height:1.15;">
-              Watch: Inside Ayam Gepuk Management
-            </h2>
-          </div>
-          <div style="font-family:var(--font-mono);font-size:11px;font-weight:700;color:var(--ink-soft);">
-            RUNTIME: 02:45
-          </div>
-        </div>
-
-        <div class="news-package-grid">
-          <div>
-            <div class="video-placeholder" style="margin-bottom:12px;">
-              <div class="play-circle">▶</div>
-              <div class="font-mono" style="font-size:12px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#FDE68A;">News Package Video Slot</div>
-              <div style="font-size:13px;color:#D1D5DB;margin-top:4px;">Embed your YouTube or broadcast package iframe here</div>
-            </div>
-            <p style="font-size:14.5px;color:var(--ink-soft);margin:0;">
-              A field report featuring lunch-rush footage, operational insights, and a breakdown of how delivery markups, staff workflow, and chili inflation are managed across Malaysia.
-            </p>
-          </div>
-
-          <div class="sub-card" style="background:var(--gold-light);box-shadow:var(--shadow-sm);">
-            <div class="font-mono" style="font-size:10px;font-weight:800;text-transform:uppercase;color:#92400E;margin-bottom:8px;">Key Management Takeaways</div>
-            <ul style="margin:0;padding-left:18px;font-size:13.5px;color:var(--ink);display:flex;flex-direction:column;gap:10px;">
-              <li><strong>Dual Pricing:</strong> Delivery menus sit ~25–30% above walk-in prices to protect margins.</li>
-              <li><strong>Add-On Engines:</strong> RM2.80 free-refill drinks (dine-in only, not applicable for food delivery), <em>kobis goreng</em>, and <em>tempe</em> quietly subsidize the chicken.</li>
-              <li><strong>Low-SKU Prep:</strong> Fewer core ingredients keep waste low and ticket speed high.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- DEDICATED INFOGRAPHICS SECTION DIRECTLY BELOW VIDEO -->
-      <section id="page-infographics" class="editorial-card" style="margin-top:28px;scroll-margin-top:96px;">
-        <span class="kicker" style="background:var(--gold-light);color:var(--ink);border-color:var(--ink);">Visual Journalism • Infographics</span>
-        <h2 class="font-serif" style="font-size:clamp(24px,3.2vw,32px);font-weight:900;margin:0 0 8px;line-height:1.15;">
-          Operations &amp; Management Breakdown
-        </h2>
-        <p style="font-size:14.5px;color:var(--ink-soft);margin:0;">
-          Embed or upload your visual infographics below to illustrate how Ayam Gepuk Tok Mat manages supply chains, staffing, and outlet profitability.
-        </p>
-
-        <div class="infographic-grid">
-          <div class="infographic-slot">
-            <div class="font-mono" style="font-size:12px;font-weight:800;color:var(--crimson);text-transform:uppercase;margin-bottom:6px;">Infographic Slot 01</div>
-            <div class="font-serif" style="font-size:20px;font-weight:900;margin-bottom:6px;">Joint-Venture (Usahasama) Management Flow</div>
-            <p style="font-size:13px;color:var(--ink-soft);max-width:300px;margin:0;">Replace this placeholder with your infographic image or SVG chart showing HQ vs. branch partner roles.</p>
-          </div>
-
-          <div class="infographic-slot">
-            <div class="font-mono" style="font-size:12px;font-weight:800;color:var(--crimson);text-transform:uppercase;margin-bottom:6px;">Infographic Slot 02</div>
-            <div class="font-serif" style="font-size:20px;font-weight:900;margin-bottom:6px;">Kitchen Cost &amp; Waste Control</div>
-            <p style="font-size:13px;color:var(--ink-soft);max-width:300px;margin:0;">Replace this placeholder with your infographic image illustrating raw material management, COGS, and staffing.</p>
-          </div>
-        </div>
-      </section>
     </section>
 
     <!-- =================================================================
@@ -914,7 +1054,7 @@
     <div class="container footer-inner">
       <div>
         <strong style="color:#FDE68A;font-family:var(--font-mono);text-transform:uppercase;">Business &amp; Management Reporting</strong><br />
-        By Liyana Aris, Auni Azmizan, Firdaus Rahman &amp; Syahira Afzanizam • SHAH ALAM • 27 December 2026
+        By Liyana Aris, Auni Azmizan, Firdaus Rahman &amp; Syahira Afzanizam • SHAH ALAM • 28 December 2026
       </div>
       <div style="font-family:var(--font-mono);opacity:0.85;">
         Source: <a href="https://www.ayamgepuktokmat.com/" target="_blank" rel="noopener noreferrer" style="color:#FDE68A;">ayamgepuktokmat.com</a> • Delivery prices via GrabFood &amp; foodpanda
@@ -959,7 +1099,7 @@
     });
 
     // =================================================================
-    // 30 DAYS IN MALAYSIA SIMULATION (Clean Verified Sources)
+    // 30 DAYS IN MALAYSIA SIMULATION (12 Unique Scenarios)
     // =================================================================
     var FIXED_RENT = 6800;
 
@@ -979,7 +1119,7 @@
         day: 4,
         title: 'Cili Padi & Chicken Spike',
         desc: 'Your supplier calls at 6:30 AM: wholesale cili padi and dressed chicken prices jumped roughly 30% nationwide this week. Your sambal is the heart of your brand.',
-        source: 'Observed Malaysian F&B cost trends',
+        source: 'Observed Malaysian F&B cost trends (regional supply routes & 2026 HQ warehouse).',
         choices: [
           { tag: 'Option A', title: 'Shrink Sambal Portion', hint: 'Keep menu prices unchanged by reducing chili per plate.', cashDelta: 200, marginDelta: 2, ratingDelta: -0.6, survivalDelta: -10, note: 'Cutting sambal quietly protects short-term cash, but ayam gepuk regulars notice immediately. One viral complaint can hurt your Google rating for months.' },
           { tag: 'Option B', title: 'Raise Price by RM1.50', hint: 'Pass the cost surge directly to dine-in customers.', cashDelta: 150, marginDelta: 3, ratingDelta: -0.2, survivalDelta: 2, note: 'Transparent price adjustments keep your unit economics intact, even if a few budget diners pause.' },
@@ -990,7 +1130,7 @@
         day: 6,
         title: '1-Star Viral Review Hits TikTok',
         desc: 'A student posts a 15-second clip complaining about a dry chicken piece and a 25-minute wait during peak lunch. It already has 18,000 views.',
-        source: 'ayamgepuktokmat.com (e-aduan portal)',
+        source: 'ayamgepuktokmat.com (e-aduan portal).',
         choices: [
           { tag: 'Option A', title: 'Public Apology + Free Meal Invite', hint: 'Own the mistake publicly and invite them back for a fresh plate.', cashDelta: -650, marginDelta: -1, ratingDelta: 0.3, survivalDelta: 5, note: 'Fast, humble recovery often flips a PR crisis into goodwill in tight campus communities.' },
           { tag: 'Option B', title: 'Argue in the Comments', hint: 'Defend your staff publicly and blame the peak lunch crowd.', cashDelta: -400, marginDelta: 0, ratingDelta: -0.7, survivalDelta: -12, note: 'Going defensive online almost always backfires—the algorithm feeds drama.' },
@@ -1001,40 +1141,7 @@
         day: 8,
         title: 'The Delivery App Trap',
         desc: 'Orders from foodpanda and GrabFood are growing fast—and riders are lining up outside. The catch: platforms take roughly a 30% commission on every app order.',
-        source: 'ayamgepuktokmat.com (delivery pricing note) & Malaysian delivery platform fee structures (foodpanda & GrabFood).',
-        choices: [
-          { tag: 'Option A', title: 'RM10.90 Loss-Leader', hint: 'Undercut nearby rivals to pack tables on Day 1.', cashDelta: -1600, marginDelta: -9, ratingDelta: 0.2, survivalDelta: -8, note: 'A RM10.90 headline price fills seats fast across Malaysian hubs, but leaves almost zero cushion once chicken, cooking oil, and gas are paid.' },
-          { tag: 'Option B', title: 'RM12.90 Sweet Spot', hint: 'Match the proven local benchmark without starving margins.', cashDelta: 400, marginDelta: 1, ratingDelta: -0.1, survivalDelta: 5, note: 'RM12.90 sits squarely in the Malaysian quick-service comfort zone—affordable enough for students and young workers while preserving healthy dine-in unit economics.' },
-          { tag: 'Option C', title: 'RM15.50 Premium Positioning', hint: 'Charge more for a cleaner dining feel and larger vibe.', cashDelta: -500, marginDelta: 5, ratingDelta: -0.3, survivalDelta: -4, note: 'Higher prices protect your margin per plate, but price-sensitive diners quickly compare you against cheaper sets three doors down.' }
-        ]
-      },
-      {
-        day: 4,
-        title: 'Cili Padi & Chicken Spike',
-        desc: 'Your supplier calls at 6:30 AM: wholesale cili padi and dressed chicken prices jumped roughly 30% nationwide this week. Your sambal is the heart of your brand.',
-        source: 'Observed Malaysian F&B cost trends (see transcript notes on regional supply routes & 2026 HQ warehouse).',
-        choices: [
-          { tag: 'Option A', title: 'Shrink Sambal Portion', hint: 'Keep menu prices unchanged by reducing chili per plate.', cashDelta: 200, marginDelta: 2, ratingDelta: -0.6, survivalDelta: -10, note: 'Cutting sambal quietly protects short-term cash, but ayam gepuk regulars notice immediately. One viral complaint can hurt your Google rating for months.' },
-          { tag: 'Option B', title: 'Raise Price by RM1.50', hint: 'Pass the cost surge directly to dine-in customers.', cashDelta: 150, marginDelta: 3, ratingDelta: -0.2, survivalDelta: 2, note: 'Transparent price adjustments keep your unit economics intact, even if a few budget diners pause.' },
-          { tag: 'Option C', title: 'Absorb the Loss', hint: 'Keep full portions and original prices to protect loyalty.', cashDelta: -2100, marginDelta: -7, ratingDelta: 0.2, survivalDelta: 3, note: 'Diners appreciate consistent value, boosting trust—but absorbing a 30% spike burns working capital dangerously fast.' }
-        ]
-      },
-      {
-        day: 6,
-        title: '1-Star Viral Review Hits TikTok',
-        desc: 'A student posts a 15-second clip complaining about a dry chicken piece and a 25-minute wait during peak lunch. It already has 18,000 views.',
-        source: 'ayamgepuktokmat.com (E-Aduan portal).',
-        choices: [
-          { tag: 'Option A', title: 'Public Apology + Free Meal Invite', hint: 'Own the mistake publicly and invite them back for a fresh plate.', cashDelta: -650, marginDelta: -1, ratingDelta: 0.3, survivalDelta: 5, note: 'Fast, humble recovery often flips a PR crisis into goodwill in tight campus communities.' },
-          { tag: 'Option B', title: 'Argue in the Comments', hint: 'Defend your staff publicly and blame the peak lunch crowd.', cashDelta: -400, marginDelta: 0, ratingDelta: -0.7, survivalDelta: -12, note: 'Going defensive online almost always backfires—the algorithm feeds drama.' },
-          { tag: 'Option C', title: 'Ignore It & Stay Quiet', hint: 'Let the video fade while quietly tightening kitchen SOPs.', cashDelta: 0, marginDelta: 0, ratingDelta: -0.3, survivalDelta: -4, note: 'Unanswered complaints linger in Google search results and quietly dent walk-in conversion.' }
-        ]
-      },
-      {
-        day: 8,
-        title: 'The Delivery App Trap',
-        desc: 'Orders from foodpanda and GrabFood are growing fast—and riders are lining up outside. The catch: platforms take roughly a 30% commission on every app order.',
-        source: 'ayamgepuktokmat.com (delivery pricing note) & Malaysian delivery platform fee structures.',
+        source: 'ayamgepuktokmat.com (delivery pricing note) & GrabFood / foodpanda platform fee structures.',
         choices: [
           { tag: 'Option A', title: 'Mark Up App Prices to RM17.50', hint: 'Shift the platform commission onto delivery customers.', cashDelta: 650, marginDelta: 2, ratingDelta: -0.2, survivalDelta: 5, note: 'Almost every surviving Malaysian F&B brand uses dual pricing—keeping walk-in menus RM12.90–RM15.90 while marking up delivery menus ~25–30%.' },
           { tag: 'Option B', title: 'Eat the Fee for Volume', hint: 'Keep app prices identical to dine-in to chase order counts.', cashDelta: -2200, marginDelta: -10, ratingDelta: 0.2, survivalDelta: -9, note: 'High sales volume with negative net margin is a classic F&B trap.' },
@@ -1067,7 +1174,7 @@
         day: 16,
         title: 'Main Tukang Gepuk Quits',
         desc: 'It is Friday at 11:30 AM and your main kitchen lead quits without notice. Your lunch queue is about to form outside the door.',
-        source: 'Anwar, HQ Operations Representative (14-day mandatory training SOP at training outlet before placement).',
+        source: 'Haji Mohd Abu Bakar, HQ Operations Representative (14-day mandatory training SOP at training outlet before placement).',
         choices: [
           { tag: 'Option A', title: 'Work the Station Yourself', hint: 'Step into the kitchen and save wages through sheer hustle.', cashDelta: 500, marginDelta: 1, ratingDelta: -0.2, survivalDelta: -6, note: 'Owner-operators save payroll through 14-hour shifts, but it introduces severe burnout.' },
           { tag: 'Option B', title: 'Hire Experienced Replacement', hint: 'Pay a higher wage immediately to protect speed and quality.', cashDelta: -1800, marginDelta: -3, ratingDelta: 0.2, survivalDelta: 6, note: 'Paying up for reliable kitchen talent hurts this week’s cash, yet prevents Friday lunch-rush delays.' },
@@ -1078,7 +1185,7 @@
         day: 18,
         title: 'Chiller Compressor Breaks Down',
         desc: 'Your main stainless-steel chiller stops cooling mid-afternoon with 40kg of marinated chicken and fresh sambal stock inside.',
-        source: 'Fazura, HQ Management Representative (no central kitchen; marination & sambal prepped in-house daily for freshness).',
+        source: 'Nor Fazura, HQ Management Representative (no central kitchen; marination & sambal prepped in-house daily for freshness).',
         choices: [
           { tag: 'Option A', title: 'Same-Day Certified Repair', hint: 'Pay emergency call-out fees to save your stock and reopen fast.', cashDelta: -1400, marginDelta: 0, ratingDelta: 0.1, survivalDelta: 3, note: 'Emergency maintenance hits cash flow hard, but saves your perishable inventory.' },
           { tag: 'Option B', title: 'Buy Ice Boxes for 3 Days', hint: 'Patch over the weekend while waiting for a cheaper technician.', cashDelta: -750, marginDelta: -1, ratingDelta: -0.3, survivalDelta: -4, note: 'Uneven temperatures risk spoilage and force your staff to scramble during prep.' },
@@ -1100,7 +1207,7 @@
         day: 23,
         title: 'Landlord Floats a Rent Hike',
         desc: 'Because the street is booming with new ayam gepuk signboards, your landlord asks for an extra RM600/month on your upcoming renewal.',
-        source: 'Fazura, HQ Management Representative (BD market research for 6–12 month investor ROI target).',
+        source: 'Nor Fazura, HQ Management Representative (BD market research for 6–12 month investor ROI target).',
         choices: [
           { tag: 'Option A', title: 'Negotiate a 2-Year Lock', hint: 'Accept a smaller +RM250 bump in exchange for rent stability.', cashDelta: -450, marginDelta: -1, ratingDelta: 0.0, survivalDelta: 4, note: 'Locking predictable occupancy costs is crucial in hot commercial rows.' },
           { tag: 'Option B', title: 'Sublet Front Kiosk Space', hint: 'Rent your sidewalk corner to a boba/dessert stall to offset rent.', cashDelta: 700, marginDelta: 1, ratingDelta: 0.1, survivalDelta: 3, note: 'Subletting dead frontage turns high rent into shared overhead while pulling in cross-traffic.' },
@@ -1122,7 +1229,7 @@
         day: 30,
         title: 'Viral Opportunity vs. Cash Reserve',
         desc: 'Final stretch of the month. Fixed rent, utilities & base staff (RM6,800) are due at closing, and you have one last strategic bet before reviewing your 30-day ledger.',
-        source: 'Fazura, HQ Management Representative (Usahasama JV model; 47 active branches across 5 states, targeting 100 by 2027).',
+        source: 'Nor Fazura, HQ Management Representative (Usahasama JV model; 47 active branches across 5 states, targeting 100 by 2027).',
         choices: [
           { tag: 'Option A', title: 'Local Event / CSR Sponsorship', hint: 'Spend to build long-term brand authority nationwide.', cashDelta: -2200, marginDelta: -1, ratingDelta: 0.3, survivalDelta: 9, note: 'Big brands like Tok Mat build long-term trust through sponsorships and community visibility.' },
           { tag: 'Option B', title: 'Bulk Chili & Chicken Contract', hint: 'Lock in next month’s supply cost upfront for stability.', cashDelta: -800, marginDelta: 3, ratingDelta: 0.0, survivalDelta: 6, note: 'Predictable COGS is the backbone of any multi-branch F&B operator.' },
