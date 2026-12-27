@@ -1045,6 +1045,9 @@
 
           <div id="calc-receipt" class="receipt-box"></div>
           <p id="calc-takeaway" style="font-size:13px;color:var(--ink-soft);margin:0;"></p>
+          <p style="font-family:var(--font-mono);font-size:10.5px;color:var(--ink-soft);margin:10px 0 0;border-top:1px dashed #D1D5DB;padding-top:8px;">
+            Note: Selling prices reflect official dine-in menus (ayamgepuktokmat.com) and certified delivery app listings (GrabFood &amp; foodpanda). COGS, RM2.40 overhead, and 30% app commission are illustrative industry estimates.
+          </p>
         </div>
       </div>
     </section>
@@ -1406,13 +1409,13 @@
     // UNIT ECONOMICS CALCULATOR
     // =================================================================
     var CALC_ITEMS = [
-      { id: 'base', name: 'Set A (Chicken, Rice, Sambal)', dine: 12.90, deliv: 17.50, cogs: 4.90, locked: true },
-      { id: 'kobis', name: 'Kobis Goreng', dine: 1.50, deliv: 2.20, cogs: 0.40 },
-      { id: 'tempe', name: 'Tempe & Tauhu', dine: 2.50, deliv: 3.90, cogs: 0.75 },
-      { id: 'teho', name: 'Teh O Ais (Free-Refill: Dine-In Only)', dine: 2.80, deliv: 3.90, cogs: 0.55 }
+      { id: 'base', name: 'Ayam Gepuk Set A', dine: 12.90, deliv: 17.08, cogs: 4.90, locked: true },
+      { id: 'kol', name: 'Add-on Kol Goreng', dine: 1.50, deliv: 4.63, cogs: 0.40 },
+      { id: 'tempe', name: 'Add-on Tauhu and Tempe', dine: 2.50, deliv: 3.97, cogs: 0.75 },
+      { id: 'teho', name: 'Teh-O Ais (Free-Refill: Dine-In Only)', dine: 2.80, deliv: 3.71, cogs: 0.55 }
     ];
     var calcMode = 'dine';
-    var calcSelected = { base: true, kobis: false, tempe: false, teho: false };
+    var calcSelected = { base: true, kol: false, tempe: false, teho: false };
 
     function setCalcMode(mode) {
       calcMode = mode;
@@ -1459,10 +1462,11 @@
         '<div class="r-row"><span>Selling Price</span><span>RM' + price.toFixed(2) + '</span></div>' +
         '<div class="r-row"><span>Food Cost (COGS)</span><span>-RM' + cogs.toFixed(2) + '</span></div>' +
         '<div class="r-row"><span>Est. Overhead</span><span>-RM' + overhead.toFixed(2) + '</span></div>' +
-        '<div class="r-row"><span>Delivery Fee (-30%)</span><span>-RM' + comm.toFixed(2) + '</span></div>' +
-        '<div class="r-row" style="border-top:2px solid var(--ink);margin-top:6px;padding-top:6px;font-weight:800;"><span>Net Profit</span><span style="color:' + (net >= 0 ? 'var(--green)' : 'var(--crimson)') + ';">RM' + net.toFixed(2) + '</span></div>';
+        (calcMode === 'deliv' ? '<div class="r-row"><span>Platform Commission (-30%)</span><span>-RM' + comm.toFixed(2) + '</span></div>' : '') +
+        '<div class="r-row" style="border-top:2px solid var(--ink);margin-top:6px;padding-top:6px;font-weight:800;"><span>Net Profit</span><span style="color:' + (net >= 0 ? 'var(--green)' : 'var(--crimson)') + ';">RM' + net.toFixed(2) + '</span></div>' +
+        '<div style="font-size:10px;color:var(--ink-soft);margin-top:8px;font-style:italic;">*Est. figures for reporting illustration; excludes customer-paid delivery fees.</div>';
       document.getElementById('calc-takeaway').textContent = calcMode === 'deliv'
-        ? 'On delivery apps, even with a markup, ~30% goes straight to platform fees—making add-ons like drinks (no free refill on delivery) and Kobis Goreng essential.'
+        ? 'On delivery apps, even with a markup, ~30% goes straight to platform fees—making add-ons like drinks (no free refill on delivery) and Kol Goreng essential.'
         : 'On dine-in tables, zero app commission lets operators offer RM2.80 free-refill drinks (dine-in only) and reinvest margin into faster service and consistent sambal quality.';
     }
 
