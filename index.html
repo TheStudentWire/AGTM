@@ -685,7 +685,7 @@
             <div class="font-mono" style="font-size:10px;font-weight:800;text-transform:uppercase;color:#92400E;margin-bottom:8px;">Key Management Takeaways</div>
             <ul style="margin:0;padding-left:18px;font-size:13.5px;color:var(--ink);display:flex;flex-direction:column;gap:10px;">
               <li><strong>Dual Pricing:</strong> Delivery menus sit ~25–30% above walk-in prices to protect margins.</li>
-              <li><strong>Add-On Engines:</strong> RM2.80 free-refill drinks, <em>kobis goreng</em>, and <em>tempe</em> quietly subsidize the chicken.</li>
+              <li><strong>Add-On Engines:</strong> RM2.80 free-refill drinks (dine-in only, not applicable for food delivery), <em>kobis goreng</em>, and <em>tempe</em> quietly subsidize the chicken.</li>
               <li><strong>Low-SKU Prep:</strong> Fewer core ingredients keep waste low and ticket speed high.</li>
             </ul>
           </div>
@@ -870,7 +870,7 @@
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px;">
         <div>
           <h1 class="page-title" style="margin-bottom:6px;">Build Your Plate &amp; Break the Margin</h1>
-          <p class="page-lead" style="margin-bottom:0;">Toggle between walk-in dine-in pricing and delivery app pricing (~30% platform commission) to see why add-ons and drinks carry the profit.</p>
+          <p class="page-lead" style="margin-bottom:0;">Toggle between walk-in dine-in pricing and delivery app pricing (~30% platform commission) to see why add-ons and drinks carry the profit. <em>Delivery prices are sourced directly from certified apps (GrabFood &amp; foodpanda).</em></p>
         </div>
         <div style="display:flex;border:var(--border);border-radius:10px;overflow:hidden;box-shadow:var(--shadow-sm);background:var(--card);">
           <button id="btn-dine" type="button" class="nav-btn active" style="border-radius:0;padding:10px 18px;" onclick="setCalcMode('dine')">Dine-In</button>
@@ -917,7 +917,7 @@
         By Liyana Aris, Auni Azmizan, Firdaus Rahman &amp; Syahira Afzanizam • SHAH ALAM • 27 December 2026
       </div>
       <div style="font-family:var(--font-mono);opacity:0.85;">
-        Source: <a href="https://www.ayamgepuktokmat.com/" target="_blank" rel="noopener noreferrer" style="color:#FDE68A;">ayamgepuktokmat.com</a>
+        Source: <a href="https://www.ayamgepuktokmat.com/" target="_blank" rel="noopener noreferrer" style="color:#FDE68A;">ayamgepuktokmat.com</a> • Delivery prices via GrabFood &amp; foodpanda
       </div>
     </div>
   </footer>
@@ -1003,6 +1003,39 @@
         desc: 'Orders from foodpanda and GrabFood are growing fast—and riders are lining up outside. The catch: platforms take roughly a 30% commission on every app order.',
         source: 'ayamgepuktokmat.com (delivery pricing note) & Malaysian delivery platform fee structures (foodpanda & GrabFood).',
         choices: [
+          { tag: 'Option A', title: 'RM10.90 Loss-Leader', hint: 'Undercut nearby rivals to pack tables on Day 1.', cashDelta: -1600, marginDelta: -9, ratingDelta: 0.2, survivalDelta: -8, note: 'A RM10.90 headline price fills seats fast across Malaysian hubs, but leaves almost zero cushion once chicken, cooking oil, and gas are paid.' },
+          { tag: 'Option B', title: 'RM12.90 Sweet Spot', hint: 'Match the proven local benchmark without starving margins.', cashDelta: 400, marginDelta: 1, ratingDelta: -0.1, survivalDelta: 5, note: 'RM12.90 sits squarely in the Malaysian quick-service comfort zone—affordable enough for students and young workers while preserving healthy dine-in unit economics.' },
+          { tag: 'Option C', title: 'RM15.50 Premium Positioning', hint: 'Charge more for a cleaner dining feel and larger vibe.', cashDelta: -500, marginDelta: 5, ratingDelta: -0.3, survivalDelta: -4, note: 'Higher prices protect your margin per plate, but price-sensitive diners quickly compare you against cheaper sets three doors down.' }
+        ]
+      },
+      {
+        day: 4,
+        title: 'Cili Padi & Chicken Spike',
+        desc: 'Your supplier calls at 6:30 AM: wholesale cili padi and dressed chicken prices jumped roughly 30% nationwide this week. Your sambal is the heart of your brand.',
+        source: 'Observed Malaysian F&B cost trends (see transcript notes on regional supply routes & 2026 HQ warehouse).',
+        choices: [
+          { tag: 'Option A', title: 'Shrink Sambal Portion', hint: 'Keep menu prices unchanged by reducing chili per plate.', cashDelta: 200, marginDelta: 2, ratingDelta: -0.6, survivalDelta: -10, note: 'Cutting sambal quietly protects short-term cash, but ayam gepuk regulars notice immediately. One viral complaint can hurt your Google rating for months.' },
+          { tag: 'Option B', title: 'Raise Price by RM1.50', hint: 'Pass the cost surge directly to dine-in customers.', cashDelta: 150, marginDelta: 3, ratingDelta: -0.2, survivalDelta: 2, note: 'Transparent price adjustments keep your unit economics intact, even if a few budget diners pause.' },
+          { tag: 'Option C', title: 'Absorb the Loss', hint: 'Keep full portions and original prices to protect loyalty.', cashDelta: -2100, marginDelta: -7, ratingDelta: 0.2, survivalDelta: 3, note: 'Diners appreciate consistent value, boosting trust—but absorbing a 30% spike burns working capital dangerously fast.' }
+        ]
+      },
+      {
+        day: 6,
+        title: '1-Star Viral Review Hits TikTok',
+        desc: 'A student posts a 15-second clip complaining about a dry chicken piece and a 25-minute wait during peak lunch. It already has 18,000 views.',
+        source: 'ayamgepuktokmat.com (E-Aduan portal).',
+        choices: [
+          { tag: 'Option A', title: 'Public Apology + Free Meal Invite', hint: 'Own the mistake publicly and invite them back for a fresh plate.', cashDelta: -650, marginDelta: -1, ratingDelta: 0.3, survivalDelta: 5, note: 'Fast, humble recovery often flips a PR crisis into goodwill in tight campus communities.' },
+          { tag: 'Option B', title: 'Argue in the Comments', hint: 'Defend your staff publicly and blame the peak lunch crowd.', cashDelta: -400, marginDelta: 0, ratingDelta: -0.7, survivalDelta: -12, note: 'Going defensive online almost always backfires—the algorithm feeds drama.' },
+          { tag: 'Option C', title: 'Ignore It & Stay Quiet', hint: 'Let the video fade while quietly tightening kitchen SOPs.', cashDelta: 0, marginDelta: 0, ratingDelta: -0.3, survivalDelta: -4, note: 'Unanswered complaints linger in Google search results and quietly dent walk-in conversion.' }
+        ]
+      },
+      {
+        day: 8,
+        title: 'The Delivery App Trap',
+        desc: 'Orders from foodpanda and GrabFood are growing fast—and riders are lining up outside. The catch: platforms take roughly a 30% commission on every app order.',
+        source: 'ayamgepuktokmat.com (delivery pricing note) & Malaysian delivery platform fee structures.',
+        choices: [
           { tag: 'Option A', title: 'Mark Up App Prices to RM17.50', hint: 'Shift the platform commission onto delivery customers.', cashDelta: 650, marginDelta: 2, ratingDelta: -0.2, survivalDelta: 5, note: 'Almost every surviving Malaysian F&B brand uses dual pricing—keeping walk-in menus RM12.90–RM15.90 while marking up delivery menus ~25–30%.' },
           { tag: 'Option B', title: 'Eat the Fee for Volume', hint: 'Keep app prices identical to dine-in to chase order counts.', cashDelta: -2200, marginDelta: -10, ratingDelta: 0.2, survivalDelta: -9, note: 'High sales volume with negative net margin is a classic F&B trap.' },
           { tag: 'Option C', title: 'Pause Delivery at Lunch Rush', hint: 'Focus strictly on full-margin walk-in tables from 12–2 PM.', cashDelta: -300, marginDelta: 3, ratingDelta: -0.1, survivalDelta: 1, note: 'Pausing delivery during peak hours protects dine-in speed and margins, though you miss hostel and office orders.' }
@@ -1078,9 +1111,9 @@
         day: 25,
         title: 'Free-Refill & Add-On Push',
         desc: 'Traffic is stabilizing, so now it is a margin game. You want to raise your average ticket value per table without hiking Set A’s headline price.',
-        source: 'ayamgepuktokmat.com (RM2.80 free-refill drinks & 16 add-ons).',
+        source: 'ayamgepuktokmat.com (RM2.80 free-refill drinks [dine-in only] & 16 add-ons).',
         choices: [
-          { tag: 'Option A', title: 'Free-Refill Drink Add-On (RM2.80)', hint: 'Low ingredient cost per cup, big afternoon appeal.', cashDelta: 750, marginDelta: 3, ratingDelta: 0.1, survivalDelta: 6, note: 'Beverages are the quiet profit engine of Malaysian F&B.' },
+          { tag: 'Option A', title: 'Free-Refill Drink Add-On (RM2.80, Dine-In Only)', hint: 'Low ingredient cost per cup, big afternoon appeal (not for delivery).', cashDelta: 750, marginDelta: 3, ratingDelta: 0.1, survivalDelta: 6, note: 'Beverages are the quiet profit engine of Malaysian F&B—free refills apply strictly to dine-in tables, not food delivery orders.' },
           { tag: 'Option B', title: 'Push Kobis Goreng & Tempe', hint: 'Train cashiers to upsell crispy sides on every plate.', cashDelta: 600, marginDelta: 3, ratingDelta: 0.0, survivalDelta: 4, note: 'Side add-ons boost revenue with minimal extra kitchen time.' },
           { tag: 'Option C', title: 'Keep the Menu Minimal', hint: 'Zero upsells—prioritize speed and simplicity only.', cashDelta: -400, marginDelta: -1, ratingDelta: 0.0, survivalDelta: -3, note: 'A streamlined menu keeps mistakes low, but leaves easy high-margin ringgit on the table.' }
         ]
@@ -1103,7 +1136,7 @@
       { title: 'The Dine-In vs. Delivery Markup', body: 'Walk-in menus sit around <strong>RM10.90–RM15.90</strong>, while delivery app listings jump to <strong>RM17.08–RM21.05</strong> on GrabFood and foodpanda (~32.4% markup) to absorb the ~25–30% platform commission.' },
       { title: 'High-Volume, Low-SKU Efficiency', body: 'A tight core menu speeds up kitchen prep, slashes food waste, and unlocks far better bulk pricing on chicken and <em>cili padi</em>.' },
       { title: 'Brand Recall in a Hyper-Saturated Market', body: 'Strong branding and a sticky tagline (<em>#XpodehXghaso</em>) act as a moat against RM10.90 price wars.' },
-      { title: 'Beverages & Add-Ons as Profit Engines', body: 'Free-refill drinks at <strong>RM2.80</strong> alongside <strong>16 add-ons</strong> (<em>kobis goreng</em>, <em>tempe</em>, <em>tauhu</em>, <em>pedal</em>) quietly subsidize the chicken when raw prices spike.' },
+      { title: 'Beverages & Add-Ons as Profit Engines', body: 'Free-refill drinks at <strong>RM2.80 (dine-in only, not for food delivery)</strong> alongside <strong>16 add-ons</strong> (<em>kobis goreng</em>, <em>tempe</em>, <em>tauhu</em>, <em>pedal</em>) quietly subsidize the chicken when raw prices spike.' },
       { title: 'Direct Feedback Loops & E-Aduan', body: 'Through an official <strong>E-Aduan</strong> portal, table QR codes, and an AI chatbot routing complaints to regional managers, strong operators catch bottlenecks early.' }
     ];
 
@@ -1268,7 +1301,7 @@
       { id: 'base', name: 'Set A (Chicken, Rice, Sambal)', dine: 12.90, deliv: 17.50, cogs: 4.90, locked: true },
       { id: 'kobis', name: 'Kobis Goreng', dine: 1.50, deliv: 2.20, cogs: 0.40 },
       { id: 'tempe', name: 'Tempe & Tauhu', dine: 2.50, deliv: 3.90, cogs: 0.75 },
-      { id: 'teho', name: 'Free-Refill Drink (Teh O Ais)', dine: 2.80, deliv: 3.90, cogs: 0.55 }
+      { id: 'teho', name: 'Teh O Ais (Free-Refill: Dine-In Only)', dine: 2.80, deliv: 3.90, cogs: 0.55 }
     ];
     var calcMode = 'dine';
     var calcSelected = { base: true, kobis: false, tempe: false, teho: false };
@@ -1321,8 +1354,8 @@
         '<div class="r-row"><span>Delivery Fee (-30%)</span><span>-RM' + comm.toFixed(2) + '</span></div>' +
         '<div class="r-row" style="border-top:2px solid var(--ink);margin-top:6px;padding-top:6px;font-weight:800;"><span>Net Profit</span><span style="color:' + (net >= 0 ? 'var(--green)' : 'var(--crimson)') + ';">RM' + net.toFixed(2) + '</span></div>';
       document.getElementById('calc-takeaway').textContent = calcMode === 'deliv'
-        ? 'On delivery apps, even with a markup, ~30% goes straight to platform fees—making add-ons like RM2.80 free-refill drinks and Kobis Goreng essential.'
-        : 'On dine-in tables, zero app commission lets operators reinvest margin into faster service and consistent sambal quality.';
+        ? 'On delivery apps, even with a markup, ~30% goes straight to platform fees—making add-ons like drinks (no free refill on delivery) and Kobis Goreng essential.'
+        : 'On dine-in tables, zero app commission lets operators offer RM2.80 free-refill drinks (dine-in only) and reinvest margin into faster service and consistent sambal quality.';
     }
 
     document.addEventListener('DOMContentLoaded', function () {
