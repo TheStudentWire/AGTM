@@ -309,11 +309,41 @@
     .btn-ink:hover { background: #2D2D2D; }
 
     /* =================================================================
-       ARTICLE, VIDEO & INFOGRAPHICS
+       ARTICLE, PULL QUOTES, VIDEO & INFOGRAPHICS
        ================================================================= */
     .article-layout { display: grid; grid-template-columns: 1fr; gap: 28px; margin-bottom: 36px; }
     .article-body p { font-size: 15.5px; color: #27272A; margin: 0 0 18px; }
     .article-body h2 { font-family: var(--font-serif); font-size: 24px; font-weight: 900; margin: 28px 0 10px; line-height: 1.2; }
+
+    .pull-quote {
+      margin: 26px 0;
+      padding: 20px 24px;
+      background: #FFFBEB;
+      border: var(--border);
+      border-left: 8px solid var(--crimson);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pull-quote p {
+      font-family: var(--font-serif);
+      font-size: clamp(19px, 2.6vw, 24px);
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+
+    .pull-quote cite {
+      display: block;
+      font-family: var(--font-mono);
+      font-style: normal;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--crimson);
+    }
 
     .video-placeholder {
       position: relative;
@@ -621,6 +651,11 @@
             Nor Fazura, the company’s Human Resource (HR) Manager, said the business began when its founder, who previously worked as a banker, developed an interest in cooking and research and development (R&amp;D).
           </p>
 
+          <figure class="article-figure">
+            <img src="images/image1.jpg" alt="Nor Fazura shares the company's journey" />
+            <figcaption>Nor Fazura shares the company’s journey from a home-based operation to an expanding food and beverage business.</figcaption>
+          </figure>
+
           <p>
             “At first, we started from home, and our founder actually enjoyed cooking and research and development (R&amp;D),” she explained.
           </p>
@@ -629,15 +664,23 @@
             The founder initially prepared 10 chickens from home before increasing production to 50 as demand grew, leading to the opening of the first physical outlet in Seremban Betaria, Negeri Sembilan.
           </p>
 
-          <p>
-            “The company’s expansion now has accelerated over the years, with three outlets opened in 2024, followed by 11 in 2025 and 31 in 2026. Now we have almost 45 outlets,” Fazura stated.
-          </p>
+          <!-- HIGHLIGHTED PULL QUOTE 1 (Nor Fazura) -->
+          <blockquote class="pull-quote">
+            <p>“The company’s expansion now has accelerated over the years, with three outlets opened in 2024, followed by 11 in 2025 and 31 in 2026. Now we have almost 45 outlets.”</p>
+            <cite>— Nor Fazura, Human Resource (HR) Manager, Ayam Gepuk Tok Mat</cite>
+          </blockquote>
 
           <p>
             Another 10 outlets are currently undergoing renovation and are expected to begin operations in 2027, bringing the company closer to its target of 100 outlets by the end of the year.
           </p>
 
           <h2>Managing Food Quality Through Standard Operating Procedures</h2>
+
+          <figure class="article-figure">
+            <img src="images/image2.jpg" alt="A customer shares his dining experience at the Kota Kemuning outlet" style="max-width:520px;margin:0 auto;" />
+            <figcaption>A customer shares his dining experience at the Kota Kemuning outlet through a Threads post.</figcaption>
+          </figure>
+
           <p>
             Maintaining consistent food quality across different locations remains one of the company’s main management priorities.
           </p>
@@ -825,9 +868,13 @@
           <p>
             Employee training is another part of the company’s operational planning. Abu Bakar said new employees undergo 14 days of training at an existing outlet before they begin working at a new branch.
           </p>
-          <p>
-            “Before they enter an outlet, whether it is a new outlet or new staff, we will train them first,” he said.
-          </p>
+
+          <!-- HIGHLIGHTED PULL QUOTE 2 (Haji Mohd Abu Bakar) -->
+          <blockquote class="pull-quote">
+            <p>“Before they enter an outlet, whether it is a new outlet or new staff, we will train them first.”</p>
+            <cite>— Haji Mohd Abu Bakar, Business Development Manager (Operations &amp; Projects)</cite>
+          </blockquote>
+
           <p>
             The training covers food preparation, kitchen procedures, bar preparation and customer service. He added that the founder personally developed the food preparation SOPs to guide employees in carrying out their duties consistently.
           </p>
